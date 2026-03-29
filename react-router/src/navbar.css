@@ -1,0 +1,27 @@
+.mainNavbar{
+    display: flex;
+    justify-content: space-between;
+    background-color: #bec8cd;
+    padding: 10px 20px;
+}
+
+.list{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+
+}
+.deco {
+    text-decoration: none;
+}
+
+.active{
+    font-size: 20px;
+    color: aqua;
+}
+
+.custom-active{
+    color: coral;
+    font-size: 20px;
+
+}

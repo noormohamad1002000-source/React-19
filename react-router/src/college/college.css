@@ -1,0 +1,19 @@
+.main{
+    text-align: center;
+    color: red;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+    
+    
+}
+
+.nav{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+

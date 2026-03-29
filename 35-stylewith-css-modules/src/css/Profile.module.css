@@ -1,0 +1,40 @@
+
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    html , body{
+        height: 100%;
+        width: 100%;
+    }
+
+.profile_card{
+    border: 2px solid black;
+    width: 200px;
+}
+
+.profile_img{
+    
+    width:  100% ;
+    object-fit: cover;
+    overflow: hidden;
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 10px 0;
+}
+
+.container{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 10px;
+}
+.textColor{
+    color: green;
+}
+

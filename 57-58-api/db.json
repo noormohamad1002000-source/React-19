@@ -1,0 +1,37 @@
+{
+    "users":[
+        {
+            "name": "Anil",
+            "age": 26,
+            "email":"anil@test.com"
+        }, {
+            "name": "Bruce",
+            "age": 29,
+            "email":"bruce@test.com"
+        }, {
+            "name": "Peater",
+            "age": 22,
+            "email":"Peater@test.com"
+        }, {
+            "name": "Tony",
+            "age": 40,
+            "email":"tony@test.com"
+        }, {
+            "name": "Sam",
+            "age": 27,
+            "email":"Sam@test.com"
+        }, {
+            "name": "Krish",
+            "age": 49,
+            "email":"Krish@test.com"
+        }, {
+            "name": "Spider-Man",
+            "age": 24,
+            "email":"Spider-Man@test.com"
+        }, {
+            "name": "Bat-Man",
+            "age": 50,
+            "email":"Bat-Man@test.com"
+        }
+    ]
+}

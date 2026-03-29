@@ -1,0 +1,11 @@
+.list{
+display: flex;
+list-style: none;
+justify-content: space-around;
+border: 1px solid greenyellow;
+}
+
+.list-head{
+    font-size: larger;
+    font-weight: 800;
+}

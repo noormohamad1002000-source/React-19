@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "name": "Tony",
+      "age": "40",
+      "email": "tony@test.com",
+      "id": "6c1a"
+    },
+    {
+      "name": "Krish",
+      "age": "49",
+      "email": "Krish@test.com",
+      "id": "4eba"
+    },
+    {
+      "name": "Bat-Man",
+      "age": "50",
+      "email": "Bat-Man@test.com",
+      "id": "7563"
+    },
+    {
+      "id": "18f0",
+      "name": "Captain Amarica",
+      "email": "captain@test.in",
+      "age": "45"
+    },
+    {
+      "name": "thor",
+      "email": "hathoda@test.com",
+      "age": "41",
+      "id": "5926"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
